@@ -50,3 +50,4 @@ const AdminPage=()=> {
         </FleetContext.Provider>
     );
 };
+export default AdminPage;

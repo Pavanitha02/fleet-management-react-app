@@ -1,6 +1,7 @@
 import {useState} from 'react';
 import {useNavigate} from 'react-router-dom';
 import {useAuth} from '../contexts/AuthContext';
+import LoginPage from '../pages/LoginPage';
 
 const login=()=>{
     const [email,setEmail]=useState('');
@@ -37,3 +38,4 @@ const login=()=>{
         </div>
     );
 }
+export default login;
